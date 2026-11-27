@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>User Profile Card Generator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>User Profile Card Generator</h1>
+
+    <!-- FORM: user enters details here -->
+    <form id="profileForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+      <label for="bio">Bio</label>
+      <textarea id="bio" name="bio" rows="3" placeholder="Write a short bio" required></textarea>
+
+      <label for="imageFile">Profile Image (choose from device)</label>
+      <input type="file" id="imageFile" name="imageFile" accept="image/*" />
+
+      <!-- small live preview of the picked file, before submit -->
+      <img id="preview" class="preview hidden" alt="preview" />
+
+      <button type="submit">Generate Profile Card</button>
+    </form>
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- ID CARD: filled by JS after backend responds -->
+    <div id="profileCard" class="profile-card hidden">
+      <img id="cardImage" src="" alt="Profile Image" />
+      <h2 id="cardName"></h2>
+      <p id="cardBio"></p>
+    </div>
+
+    <!-- shown only after a card is generated, lets user start over -->
+    <button id="newCardBtn" type="button" class="secondary-btn hidden">+ Create Another Card</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #f2f4f8;
+  margin: 0;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: none;
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.preview {
+  display: block;
+  margin: 10px auto 0;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #4a6cf7;
+}
+
+button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 12px;
+  background: #4a6cf7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3958d9;
+}
+
+.error {
+  color: #d33;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+/* ---- ID CARD (image on top, name middle, bio last) ---- */
+.profile-card {
+  margin-top: 24px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #4a6cf7;
+  background: #eee;
+}
+
+.profile-card h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+  word-break: break-word;
+}
+
+.profile-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.hidden {
+  display: none;
+}
+
+.secondary-btn {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  color: #4a6cf7;
+  border: 2px solid #4a6cf7;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  background: #eef1ff;
+}
